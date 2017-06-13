@@ -61,7 +61,7 @@
 2. Changed the DoEnqueue() function to remove the unnecessary checks that were already done by the internal queue.
 3. Added the "peakrate > rate" and "burst > mtu" checks in the CheckConfig() Function.
 4. Explored the need for a watchdog timer/scheduler and possibility for adding a different type of internal queue like RED or CODEL in TBF.
-5. Ran the ns-3-dev-git/src/traffic-control/traffic-control.cc example by using TbfQueueDisc as the root Queue Disc to see if it is properly installed and configured.
+5. Ran the ns-3-dev-git/examples/traffic-control/traffic-control.cc example by using TbfQueueDisc as the root Queue Disc to see if it is properly installed and configured.
 6. Compiled and Pushed to the TBF branch.
 
 # Week 3 :
