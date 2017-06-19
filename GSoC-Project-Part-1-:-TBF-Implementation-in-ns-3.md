@@ -73,4 +73,6 @@
 3. Started with ns-3-dev-git/examples/traffic-control/tbf-example.cc : 
     * Ported it from ns-3-dev-git/examples/traffic-control/traffic-control.cc.
     * Added tracing of m_btokens and m_ptokens.
-    * Almost done with the example.
+    * Almost done with the example - need final approval from mentor.
+    * Using the example to do a basic functionality testing of TBF.
+4. Still working on figuring out the correct default parameter values using Linux TBF man page.
