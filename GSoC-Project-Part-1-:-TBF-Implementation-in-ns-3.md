@@ -66,13 +66,14 @@
 
 # Week 3 : 
 
-1. Completed the DoDequeue() Function : 
+1. Went through the code written so far with mentor. Superficially looks fine, but need to dig in deeper for conformance.
+2. Completed the DoDequeue() Function : 
     * Watchdog Timer setup using Scheduler API in ns3 : Had some confusions regarding the watchdog timer that had to be designed to awaken the queue when there were enough tokens in the bucket for the blocked packet to be transmitted. But finally completed it by saving the EventId of the Scheduler API in DoDequeue().
     * Maintained the m_burst variable as the size of first bucket in bytes and whenever required was divided by the m_rate to get the time required to fill the first bucket.
-2. Finished the tbf.h and tbf.cc files. 
-3. Started with ns-3-dev-git/examples/traffic-control/tbf-example.cc : 
+3. Finished the tbf.h and tbf.cc files. 
+4. Started with ns-3-dev-git/examples/traffic-control/tbf-example.cc : 
     * Ported it from ns-3-dev-git/examples/traffic-control/traffic-control.cc.
     * Added tracing of m_btokens and m_ptokens.
     * Almost done with the example - need final approval from mentor.
     * Using the example to do a basic functionality testing of TBF.
-4. Still working on figuring out the correct default parameter values using Linux TBF man page.
+5. Still working on figuring out the correct default parameter values using Linux TBF man page.
