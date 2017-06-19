@@ -64,4 +64,13 @@
 5. Ran the ns-3-dev-git/examples/traffic-control/traffic-control.cc example by using TbfQueueDisc as the root Queue Disc to see if it is properly installed and configured.
 6. Compiled and Pushed to the TBF branch.
 
-# Week 3 :
+# Week 3 : 
+
+1. Completed the DoDequeue() Function : 
+    * Watchdog Timer setup using Scheduler API in ns3 : Had some confusions regarding the watchdog timer that had to be designed to awaken the queue when there were enough tokens in the bucket for the blocked packet to be transmitted. But finally completed it by saving the EventId of the Scheduler API in DoDequeue().
+    * Maintained the m_burst variable as the size of first bucket in bytes and whenever required was divided by the m_rate to get the time required to fill the first bucket.
+2. Finished the tbf.h and tbf.cc files. 
+3. Started with ns-3-dev-git/examples/traffic-control/tbf-example.cc : 
+    * Ported it from ns-3-dev-git/examples/traffic-control/traffic-control.cc.
+    * Added tracing of m_btokens and m_ptokens.
+    * Almost done with the example.
