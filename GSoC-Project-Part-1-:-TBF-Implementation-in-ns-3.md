@@ -43,7 +43,7 @@
              DataRate GetPeakrate (void);`
 
 4. Created ns-3-dev-git/src/traffic-control/model/tbf-queue-disc.cc : 
-    * Added Attributed for those declared parameters.
+    * Added Attributes for those declared parameters.
     * Defined the declared functions in the TbfQueueDisc except DoDequeue().
     * Initialized the variables and assigned the size of the second bucket to the mtu of the NetDevice.
     * Changed the datatype of the m_rate and m_peakrate parameters to DataRate from uint64_t.
