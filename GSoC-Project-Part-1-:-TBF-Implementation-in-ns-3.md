@@ -80,3 +80,6 @@
         * Data Rate (1Mbps) < Token Rate (1.2Mbps), Size of First Bucket = 150KB, - packets dequeued faster with little bursts since peak rate is not set.
         * Data Rate (1Mbps) > Token Rate (0.8Mbps), Size of First Bucket = 100KB, - packets are transmitted , but sometimes some packets get blocked and go into the queue waking scheduler condition. 
 5. Figured out the correct default parameter values using Linux TBF man page.
+
+# Week 4 : 
+
