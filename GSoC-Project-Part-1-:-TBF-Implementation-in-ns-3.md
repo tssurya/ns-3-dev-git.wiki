@@ -69,10 +69,14 @@
 2. Completed the DoDequeue() Function : 
     * Watchdog Timer setup using Scheduler API in ns3 : Had some confusions regarding the watchdog timer that had to be designed to awaken the queue when there were enough tokens in the bucket for the blocked packet to be transmitted. But finally completed it by saving the EventId of the Scheduler API in DoDequeue().
     * Maintained the m_burst variable as the size of first bucket in bytes and whenever required was divided by the m_rate to get the time required to fill the first bucket.
+    * Hence introduced the timeToFillFirstBucket and timeToFillSecondBucket variables in DoDequeue().
 3. Finished the tbf.h and tbf.cc files. 
 4. Started with ns-3-dev-git/examples/traffic-control/tbf-example.cc : 
     * Ported it from ns-3-dev-git/examples/traffic-control/traffic-control.cc.
     * Added tracing of m_btokens and m_ptokens.
     * Almost done with the example - need final approval from mentor.
-    * Using the example to do a basic functionality testing of TBF.
-5. Still working on figuring out the correct default parameter values using Linux TBF man page.
+    * Using the example to do a basic functionality testing of TBF - TBF seems to work fine, but need to do further testing. So far verified the following.
+        * Data Rate = Token Rate = 1Mbps, Size of First Bucket = 125KB, - packets are dequeued smoothly without delay.
+        * Data Rate (1Mbps) < Token Rate (1.2Mbps), Size of First Bucket = 150KB, - packets dequeued faster with little bursts since peak rate is not set.
+        * Data Rate (1Mbps) > Token Rate (0.8Mbps), Size of First Bucket = 100KB, - packets are transmitted , but sometimes some packets get blocked and go into the queue waking scheduler condition. 
+5. Figured out the correct default parameter values using Linux TBF man page.
