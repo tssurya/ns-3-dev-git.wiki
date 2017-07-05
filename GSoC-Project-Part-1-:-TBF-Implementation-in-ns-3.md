@@ -83,3 +83,27 @@
 
 # Week 4 : 
 
+1. Changed the manner of DoDequeue() implementation in TBF. 
+    * Initially we were doing the exact same implementation as done in Linux, but this made the code unreadable in ns-3. So now we implemented the same Linux logic in a simpler manner.
+    * Decided to go with bytes and seconds instead of bits and nanoseconds.
+    * Basically used the simple formula of rate = number of tokens/time.
+2. Prepared and submitted code for phase 1 review.
+3. Wrote a skeleton implementation of the TBF test suite.
+4. Tackling issues arising out of implementing the test suite and refining the TBF implementation.
+5. Added functions to get m_btokens and m_ptokens.
+5. Currently working on setting the mtu parameter (here, its the size of second token bucket) in a better manner.
+6. Also added the check conditions inside CheckConfig () function for existence and non-existence of second bucket, also for assigning the Mtu of the NetDevice to the TBF mtu parameter.
+
+# Week 5 : 
+
+1. Completed the TBF test suite : 
+    * Designed 4 test cases and went through it with mentor. Superficially looked fine, but need to dig in deeper.
+    * Fixed the error arising out of the blocking of packets condition - assert failed. cond="m_devQueueIface", file=../src/traffic-control/model/queue-disc.cc, line=520 terminate called without an active exception.
+    * Testing of TBF was also completed and everything seems to be working well.
+2. Completed TBF Documentation : 
+    * Finished the tbf.rst file inside /src/traffic-control/doc/ directory.
+3. Started with HHF reading and implementation.
+4. Still will continue to keep refining the TBF code until it is fit for merging.
+
+# Week 6 : 
+
