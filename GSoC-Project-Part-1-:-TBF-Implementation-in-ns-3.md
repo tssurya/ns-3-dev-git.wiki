@@ -98,6 +98,8 @@
 
 1. Completed the TBF test suite : 
     * Designed 4 test cases and went through it with mentor. Superficially looked fine, but need to dig in deeper.
+    * Changed the data types of m_btokens and m_ptokens.
+    * Removed the m_isBlocked Boolean value from TBF class and instead used the return value of the Dequeue () function to determine if a packet is blocked or not.
     * Fixed the error arising out of the blocking of packets condition - assert failed. cond="m_devQueueIface", file=../src/traffic-control/model/queue-disc.cc, line=520 terminate called without an active exception.
     * Testing of TBF was also completed and everything seems to be working well.
 2. Completed TBF Documentation : 
@@ -106,4 +108,3 @@
 4. Still will continue to keep refining the TBF code until it is fit for merging.
 
 # Week 6 : 
-
