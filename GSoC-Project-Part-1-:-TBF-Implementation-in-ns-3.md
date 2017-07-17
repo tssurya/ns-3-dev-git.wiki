@@ -108,3 +108,6 @@
 4. Still will continue to keep refining the TBF code until it is fit for merging.
 
 # Week 6 : 
+
+1. Completed TBF, refined code and produced mergeable patch on github which is under review.
+2. Continued with HHF implementation which can be found in the wiki page for HHF.
